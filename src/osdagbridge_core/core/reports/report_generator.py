@@ -918,7 +918,7 @@ def generate_report(payload, request):
                     doc_parts.append(ch5_design_checks(
                         payload.design_checks, bridge, ur_chart_paths, payload.girder_report_details,
                     ))
-                if 'drawings' in secs and payload.options.include_figures:
+                if 'drawings' in secs:
                     doc_parts.append(ch6_drawings(fig_paths))
 
                 doc_parts.append(ch7_quantities(payload.inputs, payload.output_dict, quantity_chart_paths))
